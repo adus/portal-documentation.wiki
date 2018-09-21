@@ -1,6 +1,6 @@
 Welcome to the portal-documentation wiki!
 
-This wiki contains some basic information on how to edit and add pages, documentation, and posts to the PORTAL Documentation website.
+This wiki contains some basic information on how to edit and add pages, documentation, and posts to the PORTAL Documentation website if you're an owner.
 
 For better and more in-depth documentation please refer to [Minimal-Mistakes](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/) (the originator of the theme being used).  
 
