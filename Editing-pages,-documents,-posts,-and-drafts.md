@@ -1,0 +1,1 @@
+Editing pages, documents, posts, and drafts can be easily done in GitHub because we use markdown. Just go to the appropriate folder and file and start editing.
